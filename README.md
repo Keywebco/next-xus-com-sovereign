@@ -6,7 +6,7 @@ Static HTML storefront. Part of the Federation's commerce layer alongside the So
 
 ## Live
 
-https://keywebco.github.io/next-xus-com-sovereign/
+https://next-xus.net/next-xus-com-sovereign/
 
 (Intended domain: next-xus.com — point the domain's DNS at GitHub Pages and add a CNAME file to go live there.)
 
@@ -21,4 +21,4 @@ Static HTML, no build step. Product listings link out to Gumroad/JIM for checkou
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
